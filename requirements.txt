@@ -1,0 +1,3 @@
+RealtimeSTT[sherpa-onnx,silero-onnx-cpu]>=1.0.0
+PyQt6>=6.6.0
+pyinstaller>=6.3.0
